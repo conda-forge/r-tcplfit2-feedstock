@@ -3,7 +3,7 @@
 
 package:
   name: r-tcplfit2
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b1d851979f54783f38799c7d751d391bb27606b7904234be73f4c7d4153480b2
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
